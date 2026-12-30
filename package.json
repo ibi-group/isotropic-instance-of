@@ -2,13 +2,13 @@
     "author": "Steven Olmsted <steven.olmsted@ibigroup.com>",
     "bugs": "https://github.com/ibi-group/isotropic-instance-of/issues",
     "dependencies": {
-        "isotropic-error": "~0.14.1",
-        "isotropic-mixin-prototype-chain": "~0.12.1"
+        "isotropic-error": "~0.15.0",
+        "isotropic-mixin-prototype-chain": "~0.12.2"
     },
     "description": "A mixin aware instanceof",
     "devDependencies": {
-        "isotropic-dev-dependencies": "~0.5.0",
-        "isotropic-make": "~0.14.1"
+        "isotropic-dev-dependencies": "~0.6.0",
+        "isotropic-make": "~0.14.2"
     },
     "engines": {
         "node": "^26.15.1",
@@ -41,5 +41,5 @@
         "test": "c8 -c ./node_modules/isotropic-dev-dependencies/config/c8.json node --test"
     },
     "type": "module",
-    "version": "0.1.0"
+    "version": "0.1.1"
 }
